@@ -99,5 +99,24 @@
         "link": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_104625_709.html",
         "source_type": "news",
         "source_name": "GovHK (Finance)"
+    },
+    {
+        "title": "Tender Notice for Lead Design Consultancy Services for Land Parcel P5 Development for Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop",
+        "link": "https://api.hsitp.org/media/5utpg1la/ca040-tender-notice_r1.pdf",
+        "source_type": "tender",
+        "source_name": "HSITP Loop"
+    },
+    {
+        "title": "Tender Notice for Minor Works for Batch 1 Development of Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop",
+        "link": "https://api.hsitp.org/media/h2pbvu41/wc020-tender-notice.pdf",
+        "source_type": "tender",
+        "source_name": "HSITP Loop"
+    },
+    {
+        "title": "Govt to publish transit systems bill",
+        "body": "<img src=\"https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317/images/20261202180140221.jpg\" /><p><p>The Government will publish the Land-based Mass Transit Systems Bill in the Gazette on Friday and introduce it to the Legislative Council for first reading next Wednesday. The bill aims to establish a universal regulatory regime for operating land-based mass transit systems under franchise. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p>&nbsp;</p><p>The Transport &amp; Logistics Bureau noted that the Government is introducing new land-based mass transit systems to drive economic growth, improve livelihoods and align with national strategies. These include Smart &amp; Green Mass Transit Systems in Kai Tak, East Kowloon and the Hung Shui Kiu/Ha Tsuen New Development Area, alongside railway projects such as the Hong Kong-Shenzhen Western Rail.</p><p>&nbsp;</p><p>Independent from the existing railway network, these projects will select operators through open tender to boost service quality via competition. Current public transport regulations are specific to modes or operators and do not cover these new systems.</p><p>&nbsp;</p><p>The bill introduces a technology-neutral, universal and standardised regulatory framework for eligible transport systems, providing a clear legal basis for future open tenders. It proposes a four-tiered framework covering primary legislation, subsidiary legislation, basic franchise terms and franchise agreements.&nbsp;</p><p>&nbsp;</p><p>The legislation rests on three pillars: establishing the legal basis for operating franchised land-based mass transit systems; regulating franchisees, public transport services and system safety; and providing for related matters.</p></p>",
+        "link": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_155441_317.html",
+        "source_type": "news",
+        "source_name": "GovHK (Infra)"
     }
 ]
